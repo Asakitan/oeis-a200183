@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this public proof using the versioned report below."
+title: 'A shell decomposition for five-term zero-sum sawtooth words'
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: '2026-11-27'
+license: MIT
+url: https://github.com/Asakitan/oeis-a200183/releases/tag/proof-v1.0.0
+repository-code: https://github.com/Asakitan/oeis-a200183
+preferred-citation:
+  type: report
+  title: 'A shell decomposition for five-term zero-sum sawtooth words'
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: https://github.com/Asakitan/oeis-a200183/blob/proof-v1.0.0/PROOF.md
